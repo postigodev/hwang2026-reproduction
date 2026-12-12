@@ -4,7 +4,7 @@ from xml.sax.saxutils import escape
 import re
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.styles import ParagraphStyle
-from reportlab.lib.enums import TA_JUSTIFY, TA_CENTER
+from reportlab.lib.enums import TA_JUSTIFY, TA_CENTER, TA_LEFT
 from reportlab.pdfbase.pdfmetrics import stringWidth
 from reportlab.platypus import Paragraph
 
@@ -23,13 +23,14 @@ def page(c, text, number, size):
     c.setFont(roman, 10)
     c.drawCentredString(W/2, 35, str(number))
 
-    def paragraph(value, font=roman, pt=size, inset=0, center=False, indent=0, after=5):
+    def paragraph(value, font=roman, pt=size, inset=0, center=False, hanging=0, after=5):
         nonlocal y
         value = escape(value).replace("10⁻⁷", "10<super>−7</super>")
-        if value.startswith("https://github.com/"):
-            value = f'<link href="{value}">{value}</link>'
-        style = ParagraphStyle("body", fontName=font, fontSize=pt, leading=pt*1.30,
-                               firstLineIndent=indent, alignment=TA_CENTER if center else TA_JUSTIFY)
+        value = re.sub(r"[*]([^*]+)[*]", r"<i>\1</i>", value)
+        value = re.sub(r"https://[^ ]+", r'<link href="\g<0>">\g<0></link>', value)
+        style = ParagraphStyle("body", fontName=font, fontSize=pt, leading=pt*(2 if hanging else 1.30),
+                               leftIndent=hanging, firstLineIndent=-hanging,
+                               alignment=TA_CENTER if center else (TA_LEFT if hanging else TA_JUSTIFY))
         p = Paragraph(value,style)
         _, height = p.wrap(WIDTH-2*inset, H)
         y -= height
@@ -66,6 +67,7 @@ def page(c, text, number, size):
         c.line(left-4,y,left+span+4,y)
         y -= 9
 
+    references = False
     abstract = False
     for block in text.strip().split("\n\n"):
         if block.startswith("# "):
@@ -73,16 +75,18 @@ def page(c, text, number, size):
             paragraph(title[2:],roman,22,center=True,after=4)
             paragraph(subtitle.strip("*"),italic,13,center=True,after=14)
         elif block.startswith("Piero Postigo"):
-            author,affiliation,url,date = block.replace("<br>", "").splitlines()
+            author,affiliation,url,kind,date = block.replace("<br>", "").splitlines()
             paragraph(author,roman,13,center=True,after=3)
-            paragraph(affiliation,italic,10,center=True,after=3)
+            paragraph(affiliation.strip("*"),italic,10,center=True,after=3)
             paragraph(url,roman,10,center=True,after=3)
+            paragraph(kind,roman,10,center=True,after=2)
             paragraph(date,roman,10,center=True,after=12)
         elif block.startswith("## "):
+            references = block == "## References"
             abstract = block=="## Abstract"
             if y < H-65:
                 y -= 6
-            paragraph(block[3:],bold,11 if abstract else 14,center=abstract,after=6)
+            paragraph(block[3:],bold,11 if abstract else 14,center=abstract or references,after=6)
         elif block.startswith("### "):
             y -= 4
             paragraph(block[4:],italic,12,after=4)
@@ -93,6 +97,8 @@ def page(c, text, number, size):
             paragraph(block,roman,size-.6,center=True,after=5)
         elif block.startswith("*"):
             paragraph(block.strip("*"),italic,size-1,after=7)
+        elif references:
+            paragraph(block, hanging=36, after=0)
         elif abstract:
             paragraph(block,roman,size-.7,inset=23,after=8)
         else:

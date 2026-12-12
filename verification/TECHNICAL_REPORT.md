@@ -2,9 +2,10 @@
 *An independent computational reproduction of Hwang et al. (2026)*
 
 Piero Postigo<br>
-Knox College. Affiliation for identification only. No institutional endorsement is implied.<br>
+*Knox College*<br>
 https://github.com/postigodev/hwang2026-reproduction<br>
-Technical report · 11 December 2026
+Technical Report<br>
+11 December 2026
 
 ## Abstract
 
@@ -109,7 +110,7 @@ Table A1. Mutually exclusive diagnostic outcomes across twelve fits.
 | Geweke statistic and gradient | 6 |
 | All three | 4 |
 
-We used coda for ESS and Geweke diagnostics (Geweke, 1992, Plummer et al., 2006). We flagged effective sample size (ESS) below 100, absolute Geweke z above 2 and absolute gradient divided by the sampled statistic’s standard deviation above 0.10. The gradient screen is a scale check. In M3 at seed 735191, 17 terms exceeded it. Kinship ESS was 44.6, z was 2.59 and the scaled gradient was 0.211. The aligned pseudolikelihood design had rank 23 across 18,018 layer dyads. A linear program found no separating direction at tolerance 10⁻⁷. This check cannot establish global likelihood stability.
+We used coda (Plummer et al., 2006) to estimate ESS and compute the diagnostic proposed by Geweke (1992). We flagged effective sample size (ESS) below 100, absolute Geweke z above 2 and absolute gradient divided by the sampled statistic’s standard deviation above 0.10. The gradient screen is a scale check. In M3 at seed 735191, 17 terms exceeded it. Kinship ESS was 44.6, z was 2.59 and the scaled gradient was 0.211. The aligned pseudolikelihood design had rank 23 across 18,018 layer dyads. A linear program found no separating direction at tolerance 10⁻⁷. This check cannot establish global likelihood stability.
 
 ### Correction to simulation initialization
 
@@ -138,11 +139,11 @@ Table B1. Statistics exceeding the between-chain diagnostic threshold.
 
 For simulated count X and observed count O, the original within-layer test includes ties in both tails. The cross-layer test uses X below O and X above O. Both double the smaller tail probability and cap the result at one. In M3 material-to-labor reciprocity, 140 of 4,096 draws exceeded 25 and 91 equaled it. The strict estimate was 0.0684 and the inclusive estimate was 0.1128.
 
-We used the larger of the batch-means standard error (16 batches of 64 per chain, Flegal and Jones, 2010) and the standard error across chain means for each tail indicator. Only 4 of 108 selected tails met the targets of Monte Carlo standard error at most 0.005, ESS at least 400 and at least 20 hits and misses. This screen precedes assessment of mixing. The strict upper-tail error in the example was 0.00551. Doubling that error gives a local approximation that omits tail switching and fit uncertainty.
+We used the larger of the batch-means standard error (Flegal & Jones, 2010), computed from 16 batches of 64 per chain, and the standard error across chain means for each tail indicator. Only 4 of 108 selected tails met the targets of Monte Carlo standard error at most 0.005, ESS at least 400 and at least 20 hits and misses. This screen precedes assessment of mixing. The strict upper-tail error in the example was 0.00551. Doubling that error gives a local approximation that omits tail switching and fit uncertainty.
 
 ## AI assistance
 
-OpenAI Codex wrote and ran substantial portions of the R and Python analysis, implemented the alignment checks, refits and simulation diagnostics, calculated and interpreted results, and drafted this report and repository documentation. Piero Postigo set the scope, requested the validation stages and approved the scientific framing and presentation. Scientific Agent Skills informed writing and critical appraisal. Independent methodological review remains necessary.
+OpenAI Codex wrote and ran substantial portions of the R and Python analysis, implemented the alignment checks, refits and simulation diagnostics, calculated and interpreted results, and drafted this report and repository documentation. Piero Postigo set the scope, requested the validation stages and approved the scientific framing and presentation. Scientific Agent Skills (Kassis et al., 2026) informed writing and critical appraisal. Independent methodological review remains necessary.
 
 <!-- page -->
 
@@ -177,16 +178,16 @@ Which original records would identify the vertex mapping used at estimation? Wou
 
 ## References
 
-Flegal, J. M., and Jones, G. L. (2010). Batch means and spectral variance estimators in Markov chain Monte Carlo. Annals of Statistics, 38, 1034-1070.
+Flegal, J. M., & Jones, G. L. (2010). Batch means and spectral variance estimators in Markov chain Monte Carlo. *The Annals of Statistics, 38*(2), 1034–1070. https://doi.org/10.1214/09-AOS735
 
-Geweke, J. (1992). Evaluating the accuracy of sampling-based approaches to the calculation of posterior moments. In Bayesian Statistics 4, pp. 169-193. Oxford University Press.
+Geweke, J. (1992). Evaluating the accuracy of sampling-based approaches to the calculation of posterior moments. In J. M. Bernardo, J. O. Berger, A. P. Dawid, & A. F. M. Smith (Eds.), *Bayesian statistics 4: Proceedings of the Fourth Valencia International Meeting* (pp. 169–193). Oxford University Press. https://doi.org/10.1093/oso/9780198522669.003.0010
 
-Hummel, R. M., Hunter, D. R., and Handcock, M. S. (2012). Improving simulation-based algorithms for fitting ERGMs. Journal of Computational and Graphical Statistics, 21, 920-939.
+Hummel, R. M., Hunter, D. R., & Handcock, M. S. (2012). Improving simulation-based algorithms for fitting ERGMs. *Journal of Computational and Graphical Statistics, 21*(4), 920–939. https://doi.org/10.1080/10618600.2012.679224
 
-Hwang, J., MacLaren, N. G., Nolin, D., Cully, S., Alam, N., and Shenk, M. K. (2026). Reciprocal exchanges across multilayered networks show an emerging patron–client system led by salaried households. Evolutionary Human Sciences, 8, e29. doi:10.1017/ehs.2026.10061.
+Hwang, J., MacLaren, N. G., Nolin, D., Cully, S., Alam, N., & Shenk, M. K. (2026). Reciprocal exchanges across multilayered networks show an emerging patron–client system led by salaried households. *Evolutionary Human Sciences, 8*, Article e29. https://doi.org/10.1017/ehs.2026.10061
 
-Kassis, T., Agarwal, V., He, Y., Patel, D., and Brueckner, A. M. (2026). Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents. arXiv:2609.00065.
+Kassis, T., Agarwal, V., He, Y., Patel, D., & Brueckner, A. M. (2026). *Scientific agent skills: A library of procedural knowledge for research agents* [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2609.00065
 
-Plummer, M., Best, N., Cowles, K., and Vines, K. (2006). CODA: Convergence diagnosis and output analysis for MCMC. R News, 6(1), 7-11.
+Plummer, M., Best, N., Cowles, K., & Vines, K. (2006). CODA: Convergence diagnosis and output analysis for MCMC. *R News, 6*(1), 7–11. https://cran.r-project.org/doc/Rnews/Rnews_2006-1.pdf
 
-Vehtari, A., Gelman, A., Simpson, D., Carpenter, B., and Bürkner, P.-C. (2021). Rank-normalization, folding, and localization: An improved R-hat for assessing convergence of MCMC. Bayesian Analysis, 16, 667-718.
+Vehtari, A., Gelman, A., Simpson, D., Carpenter, B., & Bürkner, P.-C. (2021). Rank-normalization, folding, and localization: An improved R-hat for assessing convergence of MCMC. *Bayesian Analysis, 16*(2), 667–718. https://doi.org/10.1214/20-BA1221
