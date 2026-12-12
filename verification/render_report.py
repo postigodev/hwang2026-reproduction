@@ -26,6 +26,8 @@ def page(c, text, number, size):
     def paragraph(value, font=roman, pt=size, inset=0, center=False, indent=0, after=5):
         nonlocal y
         value = escape(value).replace("10⁻⁷", "10<super>−7</super>")
+        if value.startswith("https://github.com/"):
+            value = f'<link href="{value}">{value}</link>'
         style = ParagraphStyle("body", fontName=font, fontSize=pt, leading=pt*1.30,
                                firstLineIndent=indent, alignment=TA_CENTER if center else TA_JUSTIFY)
         p = Paragraph(value,style)
@@ -70,9 +72,11 @@ def page(c, text, number, size):
             title, subtitle = block.splitlines()
             paragraph(title[2:],roman,22,center=True,after=4)
             paragraph(subtitle.strip("*"),italic,13,center=True,after=14)
-        elif block.startswith("Piero Postigo\n"):
-            author,date = block.splitlines()
+        elif block.startswith("Piero Postigo"):
+            author,affiliation,url,date = block.replace("<br>", "").splitlines()
             paragraph(author,roman,13,center=True,after=3)
+            paragraph(affiliation,italic,10,center=True,after=3)
+            paragraph(url,roman,10,center=True,after=3)
             paragraph(date,roman,10,center=True,after=12)
         elif block.startswith("## "):
             abstract = block=="## Abstract"

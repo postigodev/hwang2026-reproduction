@@ -1,7 +1,9 @@
 # Household ordering in a multilayer ERGM
 *An independent computational reproduction of Hwang et al. (2026)*
 
-Piero Postigo
+Piero Postigo<br>
+Knox College. Affiliation for identification only. No institutional endorsement is implied.<br>
+https://github.com/postigodev/hwang2026-reproduction<br>
 Technical report · 11 December 2026
 
 ## Abstract
@@ -37,7 +39,7 @@ Table 1. Observed support ties with a change in assigned value.
 
 Across these ties, the distance statistic fell from 55,628.83 to 30,189.12 recorded units and the kinship statistic rose from 114 to 506. The other 21 observed model statistics remained unchanged. These checks precede estimation.
 
-The original script stopped at an unavailable labor attribute in our environment. We redirected reads to the pinned files and substituted the available labor attribute names. Each refit used the same patch, 23 terms, three seeds and Hummel stopping rule. Supplementary Table 5 of the article reports a kinship odds ratio of 1.213 (95% interval 1.078–1.366). M0 below is our positional refit.
+The original script stopped at an unavailable labor attribute in our environment. We redirected reads to the pinned files and substituted the available labor attribute names. Each refit used the same patch, 23 terms, three seeds and Hummel stopping rule (Hummel et al., 2012). Supplementary Table 5 of the article reports a kinship odds ratio of 1.213 (95% interval 1.078–1.366). M0 below is our positional refit.
 
 Table 2. Conditional odds ratios across the three estimation seeds.
 
@@ -107,7 +109,7 @@ Table A1. Mutually exclusive diagnostic outcomes across twelve fits.
 | Geweke statistic and gradient | 6 |
 | All three | 4 |
 
-We flagged effective sample size (ESS) below 100, absolute Geweke z above 2 and absolute gradient divided by the sampled statistic’s standard deviation above 0.10. The gradient screen is a scale check. In M3 at seed 735191, 17 terms exceeded it. Kinship ESS was 44.6, z was 2.59 and the scaled gradient was 0.211. The aligned pseudolikelihood design had rank 23 across 18,018 layer dyads. A linear program found no separating direction at tolerance 10⁻⁷. This check cannot establish global likelihood stability.
+We used coda for ESS and Geweke diagnostics (Geweke, 1992, Plummer et al., 2006). We flagged effective sample size (ESS) below 100, absolute Geweke z above 2 and absolute gradient divided by the sampled statistic’s standard deviation above 0.10. The gradient screen is a scale check. In M3 at seed 735191, 17 terms exceeded it. Kinship ESS was 44.6, z was 2.59 and the scaled gradient was 0.211. The aligned pseudolikelihood design had rank 23 across 18,018 layer dyads. A linear program found no separating direction at tolerance 10⁻⁷. This check cannot establish global likelihood stability.
 
 ### Correction to simulation initialization
 
@@ -121,7 +123,7 @@ The 24 paths each supplied 1,117 draws. Four overlapping windows of 256 draws cr
 
 For each model we fixed coefficients at seed 890716. Four independent simulation seeds started from the observed network, an empty network, a random network with triple the observed layer counts and a common complete directed cluster of 20 households in each layer. The construction preserved the layer blocks, vertices and attributes. Starts and seeds are confounded. This check does not diagnose the separate M3 fit at seed 735191.
 
-Each trajectory provided 1,024 draws after 524,288 burn-in proposals, with 4,096 proposals between draws. We stopped after the planned 16 trajectories. The larger of the rank-normalized and folded split R-hat values was compared with 1.01. Layer sizes ranged from 89 to 314 after burn-in. Agreement across these starts cannot rule out distant modes.
+Each trajectory provided 1,024 draws after 524,288 burn-in proposals, with 4,096 proposals between draws. We stopped after the planned 16 trajectories. The larger of the rank-normalized and folded split R-hat values was compared with 1.01 (Vehtari et al., 2021). Layer sizes ranged from 89 to 314 after burn-in. Agreement across these starts cannot rule out distant modes.
 
 Table B1. Statistics exceeding the between-chain diagnostic threshold.
 
@@ -136,11 +138,11 @@ Table B1. Statistics exceeding the between-chain diagnostic threshold.
 
 For simulated count X and observed count O, the original within-layer test includes ties in both tails. The cross-layer test uses X below O and X above O. Both double the smaller tail probability and cap the result at one. In M3 material-to-labor reciprocity, 140 of 4,096 draws exceeded 25 and 91 equaled it. The strict estimate was 0.0684 and the inclusive estimate was 0.1128.
 
-We used the larger of the batch-means standard error (16 batches of 64 per chain) and the standard error across chain means for each tail indicator. Only 4 of 108 selected tails met the targets of Monte Carlo standard error at most 0.005, ESS at least 400 and at least 20 hits and misses. This screen precedes assessment of mixing. The strict upper-tail error in the example was 0.00551. Doubling that error gives a local approximation that omits tail switching and fit uncertainty.
+We used the larger of the batch-means standard error (16 batches of 64 per chain, Flegal and Jones, 2010) and the standard error across chain means for each tail indicator. Only 4 of 108 selected tails met the targets of Monte Carlo standard error at most 0.005, ESS at least 400 and at least 20 hits and misses. This screen precedes assessment of mixing. The strict upper-tail error in the example was 0.00551. Doubling that error gives a local approximation that omits tail switching and fit uncertainty.
 
 ## AI assistance
 
-OpenAI Codex wrote and ran substantial portions of the R and Python analysis, implemented the alignment checks, refits and simulation diagnostics, calculated and interpreted results, and drafted this report and repository documentation. The author directed the scope and requested the validation stages. Scientific Agent Skills informed writing and critical appraisal. Independent methodological review remains necessary.
+OpenAI Codex wrote and ran substantial portions of the R and Python analysis, implemented the alignment checks, refits and simulation diagnostics, calculated and interpreted results, and drafted this report and repository documentation. Piero Postigo set the scope, requested the validation stages and approved the scientific framing and presentation. Scientific Agent Skills informed writing and critical appraisal. Independent methodological review remains necessary.
 
 <!-- page -->
 
@@ -171,8 +173,20 @@ The repository includes the run ledger, aggregate draws, coefficient and diagnos
 
 Which original records would identify the vertex mapping used at estimation? Would independent estimating-equation checks clarify the gradient warnings for M3 at seed 735191? How could additional starting states distinguish slow exploration from separated modes? How should discrete ties, fitted-parameter uncertainty and dependence across panels affect interpretation of the 27 comparisons?
 
+<!-- page -->
+
 ## References
+
+Flegal, J. M., and Jones, G. L. (2010). Batch means and spectral variance estimators in Markov chain Monte Carlo. Annals of Statistics, 38, 1034-1070.
+
+Geweke, J. (1992). Evaluating the accuracy of sampling-based approaches to the calculation of posterior moments. In Bayesian Statistics 4, pp. 169-193. Oxford University Press.
+
+Hummel, R. M., Hunter, D. R., and Handcock, M. S. (2012). Improving simulation-based algorithms for fitting ERGMs. Journal of Computational and Graphical Statistics, 21, 920-939.
 
 Hwang, J., MacLaren, N. G., Nolin, D., Cully, S., Alam, N., and Shenk, M. K. (2026). Reciprocal exchanges across multilayered networks show an emerging patron–client system led by salaried households. Evolutionary Human Sciences, 8, e29. doi:10.1017/ehs.2026.10061.
 
 Kassis, T., Agarwal, V., He, Y., Patel, D., and Brueckner, A. M. (2026). Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents. arXiv:2609.00065.
+
+Plummer, M., Best, N., Cowles, K., and Vines, K. (2006). CODA: Convergence diagnosis and output analysis for MCMC. R News, 6(1), 7-11.
+
+Vehtari, A., Gelman, A., Simpson, D., Carpenter, B., and Bürkner, P.-C. (2021). Rank-normalization, folding, and localization: An improved R-hat for assessing convergence of MCMC. Bayesian Analysis, 16, 667-718.
