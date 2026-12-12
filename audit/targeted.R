@@ -1,0 +1,59 @@
+options(warn=1)
+suppressPackageStartupMessages(library(ergm.multi))
+a=commandArgs(TRUE);m=as.integer(a[1]);k=as.integer(a[2]);out=a[3]
+fit=readRDS(sprintf("M%d_890716/fit.rds",m))
+panels=read.csv("panels.csv")
+source("count.R")
+nw=fit$network
+stopifnot(is.directed(nw),!isTRUE(nw%n%"loops"),!isTRUE(nw%n%"multiple"),grepl("blockdiag",deparse((nw%n%"ergm")$constraints)))
+obs=as.matrix(nw)
+if(k>0){
+ set.seed(160772+k)
+ nw=network::delete.edges(nw,which(!vapply(nw$mel,is.null,logical(1))))
+ stopifnot(network.edgecount(nw)==0)
+ if(k>1)for(j in 1:3){
+   v=which(layer==keys[j])
+   if(k==3)v=v[1:20]
+   ix=as.matrix(expand.grid(v,v));ix=ix[ix[,1]!=ix[,2],]
+   if(k==2)ix=ix[sample.int(nrow(ix),3*c(176,236,134)[j]),]
+   nw=network::add.edges(nw,ix[,1],ix[,2])
+ }
+}
+stopifnot(identical(nw$val,fit$network$val),all(diag(as.matrix(nw))==0),all(as.matrix(nw)[outer(layer,layer,"!=")]==0))
+structure_check=function(net){
+ e=network::as.edgelist(net)
+ unlist(lapply(keys,function(key){
+  z=e[layer[e[,1]]==key,,drop=FALSE]
+  g=igraph::make_empty_graph(78,directed=TRUE)
+  if(nrow(z))g=igraph::add_edges(g,as.vector(t(matrix(pos[z],ncol=2))))
+  deg=igraph::degree(g)
+  setNames(c(nrow(z),max(igraph::degree(g,mode="in")),max(igraph::degree(g,mode="out")),sd(deg),max(igraph::components(g,mode="weak")$csize),sum(obs[z])),paste0(key,c("_n","_maxin","_maxout","_sddeg","_giant","_retained")))
+ }))
+}
+initial=structure_check(nw)
+stopifnot(all(initial[c(1,7,13)]==list(c(176,236,134),rep(0,3),c(528,708,402),rep(380,3))[[k+1]]))
+ff=fit$formula;ff[[2]]=quote(nw);environment(ff)=list2env(list(nw=nw),parent=environment(fit$formula))
+init=summary(ff)
+print(initial);print(init)
+write.csv(as.data.frame(t(c(initial,init))),file.path(out,"start.csv"),row.names=FALSE)
+if(length(a)>3 && a[4]=="check")quit()
+smoke=length(a)>3
+n=if(smoke)4L else 1024L
+seed=812310L+10L*m+k
+set.seed(seed)
+t0=proc.time()
+nets=simulate(fit,basis=nw,nsim=n,control=ergm::control.simulate.ergm(MCMC.interval=if(smoke)64 else 4096,MCMC.burnin=if(smoke)64 else 524288),output="network")
+print(proc.time()-t0)
+st=as.matrix(attr(nets,"stats"))
+stopifnot(ncol(st)==23,nrow(st)==n)
+names0=names(init);stopifnot(identical(colnames(st),names0))
+for(i in c(1,n)){
+ environment(ff)$nw=nets[[i]]
+ stopifnot(isTRUE(all.equal(as.numeric(summary(ff)),as.numeric(st[i,]),tolerance=1e-7)))
+}
+v=t(vapply(nets,function(x)c(count(x),structure_check(x)),numeric(45)))
+colnames(v)=c(panels$panel,names(initial))
+stopifnot(all(v[,c(28,34,40)]==st[,c(3,8,13)]))
+colnames(st)=paste0("T",1:23)
+write.csv(cbind(st,v),file.path(out,"series.csv"),row.names=FALSE)
+print(proc.time()-t0)

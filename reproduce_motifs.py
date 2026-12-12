@@ -3,13 +3,14 @@
 
 Source: Hwang et al. (2026), public anonymized MatlabMultinetwork data.
 This is NOT a reproduction of the original ergm.multi model or Monte Carlo tests.
-Downloads only published CSVs from a pinned GitHub commit, or reads local CSVs.
+Downloads the published script and CSVs from a pinned GitHub commit, or reads local CSVs.
 
 Usage:
   python reproduce_motifs.py --download --output results.json
   python reproduce_motifs.py --data-dir ./csv --output results.json
 """
 import argparse
+import re
 import csv
 import io
 import json
@@ -61,14 +62,21 @@ def read_rows(filename, data_dir, allow_download):
 def construct(data_dir, download):
     raw_nodes = read_rows(FILES["nodes"], data_dir, download)
     attrs = {r["name"]: {k: int(r[k]) for k in ATTRS} for r in raw_nodes}
-    # The authors' R source explicitly excludes BDSU019 from each graph.
-    attrs.pop("BDSU019", None)
+    # Read the exclusion from the authors' script, keeping records local.
+    source = data_dir / "MatlabMultinet.R"
+    if download and not source.exists():
+        source.write_bytes(urlopen(BASE + source.name, timeout=30).read())
+    removed = set(re.findall(r'-\s*vertex\("([^"]+)"\)', source.read_text(encoding="utf-8-sig")))
+    if len(removed) != 1:
+        raise ValueError("Expected one distinct excluded vertex")
+    excluded = removed.pop()
+    attrs.pop(excluded)
     edges = {}
     raw_stats = {}
     for layer in LAYERS:
         rows = read_rows(FILES[layer], data_dir, download)
         valid = [(r["Source"], r["Target"]) for r in rows
-                 if r["Source"] != "BDSU019" and r["Target"] != "BDSU019"
+                 if r["Source"] != excluded and r["Target"] != excluded
                  and r["Source"] != r["Target"]]
         if layer == "labor":  # R script: reverse_edges(inv_help_graph)
             valid = [(b, a) for a, b in valid]

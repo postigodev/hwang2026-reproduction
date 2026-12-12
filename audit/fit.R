@@ -1,0 +1,31 @@
+options(warn=1)
+a=commandArgs(TRUE)
+m=as.integer(a[1]); seed=as.integer(a[2]); out=a[3]
+p=read.csv("packages.csv")
+v=vapply(p$Package,function(x) as.character(read.dcf(file.path(find.package(x),"DESCRIPTION"),fields="Version")[1,1]),character(1))
+print(p[p$Version!=v,])
+stopifnot(getRversion()=="4.3.2",all(p$Version==v))
+source("refit_design.R")
+d=load_design()
+both=alignment_audit(d,out)
+f=d$released
+rhs=deparse1(f[[3]])
+if(m%%2==1) rhs=sub('edgecov(distance_network, "distance")','edgecov(distance_by_id)',rhs,fixed=TRUE)
+if(m>=2) rhs=sub('edgecov(kin_network)','edgecov(kinship_by_id)',rhs,fixed=TRUE)
+if(m>0) f[[3]]=str2lang(rhs)
+s=summary(f); ref=summary(d$released); alt=summary(both)
+target=ref
+if(m%%2==1) target[1]=alt[1]
+if(m>=2) target[2]=alt[2]
+stopifnot(length(s)==23,isTRUE(all.equal(unname(s),unname(target))),identical(environment(f),d$env))
+panels=read.csv("panels.csv")
+fit=list(network=d$env$multi_network)
+source("count.R")
+stopifnot(all(count(fit$network)==panels$observed))
+print(f);print(s);print(sessionInfo())
+if(length(a)>3)quit()
+set.seed(seed)
+fit=ergm::ergm(f,control=ergm::control.ergm(MCMLE.termination="Hummel"))
+saveRDS(fit,file.path(out,"fit.rds"))
+print(list(failure=fit$failure,iterations=fit$iterations,step=fit$steplen.hist))
+print(coef(fit))

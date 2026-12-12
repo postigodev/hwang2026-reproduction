@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" width="920" height="510">
+<title>Covariate changes on observed ties</title><rect width="100%" height="100%" fill="white"/>
+<text x="36" y="51" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="31" font-weight="700" fill="#000000">Covariate changes on observed ties</text>
+<text x="36" y="96" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#242424">Directed support ties after household ID alignment</text>
+<text x="36" y="160" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" fill="#000000">Distance</text>
+<text x="884" y="160" text-anchor="end" font-family="Arial,Liberation Sans,sans-serif" font-size="31" font-weight="700" fill="#000000">92.3%</text>
+<path d="M36 196 L884 196" stroke="#C8C8C8" stroke-width="38"/>
+<path d="M36 196 L818.7692307692307 196" stroke="#83CEE7" stroke-width="38"/>
+<path d="M818.7692307692307 173 L818.7692307692307 219" stroke="#17177D" stroke-width="3"/>
+<text x="36" y="246" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#242424">504 of 546 directed ties</text>
+<text x="36" y="293" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" fill="#000000">Kinship</text>
+<text x="884" y="293" text-anchor="end" font-family="Arial,Liberation Sans,sans-serif" font-size="31" font-weight="700" fill="#000000">72.2%</text>
+<path d="M36 329 L884 329" stroke="#C8C8C8" stroke-width="38"/>
+<path d="M36 329 L647.92673992674 329" stroke="#83CEE7" stroke-width="38"/>
+<path d="M647.92673992674 306 L647.92673992674 352" stroke="#17177D" stroke-width="3"/>
+<text x="36" y="379" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#242424">394 of 546 directed ties</text>
+<path d="M36 405 L884 405" stroke="#DADADA" stroke-width="1"/>
+<text x="36" y="450" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#242424">Each directed tie counts once per layer. The two sets of changed ties can overlap.</text>
+<text x="36" y="481" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#242424">This check concerns the released code. The published execution remains unverified.</text>
+</svg>

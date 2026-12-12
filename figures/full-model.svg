@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1220" width="1000" height="1220">
+<title>Multilayer ERGM coefficients</title><rect width="100%" height="100%" fill="white"/>
+<text x="36" y="51" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="32" font-weight="700" fill="#000000">Multilayer ERGM coefficients</text>
+<circle cx="44" cy="118" r="6" fill="#83CEE7" stroke="#237FA1"/>
+<text x="60" y="124" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#000000">Released code</text>
+<rect x="238" y="112" width="12" height="12" fill="#17177D"/>
+<text x="260" y="124" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#000000">ID-aligned</text>
+<text x="960" y="124" text-anchor="end" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#242424">Log odds with 95% Wald intervals</text>
+<path d="M390 1098 L930 1098" stroke="#000000" stroke-width="1.25"/>
+<path d="M390 1098 L390 1103" stroke="#000000" stroke-width="1.25"/>
+<text x="390" y="1123" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">-6</text>
+<path d="M480 1098 L480 1103" stroke="#000000" stroke-width="1.25"/>
+<text x="480" y="1123" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">-4</text>
+<path d="M570 1098 L570 1103" stroke="#000000" stroke-width="1.25"/>
+<text x="570" y="1123" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">-2</text>
+<path d="M660 150 L660 1098" stroke="#888888" stroke-width="1.25"/>
+<path d="M660 1098 L660 1103" stroke="#000000" stroke-width="1.25"/>
+<text x="660" y="1123" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0</text>
+<path d="M750 1098 L750 1103" stroke="#000000" stroke-width="1.25"/>
+<text x="750" y="1123" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">2</text>
+<path d="M840 1098 L840 1103" stroke="#000000" stroke-width="1.25"/>
+<text x="840" y="1123" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">4</text>
+<path d="M930 1098 L930 1103" stroke="#000000" stroke-width="1.25"/>
+<text x="930" y="1123" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">6</text>
+<text x="36" y="179" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="700" fill="#000000">Distance (100 recorded units)</text>
+<path d="M648.1062744202513 165 L654.023336624594 165" stroke="#237FA1" stroke-width="3"/>
+<path d="M648.1062744202513 160 L648.1062744202513 170" stroke="#237FA1" stroke-width="2"/>
+<path d="M654.023336624594 160 L654.023336624594 170" stroke="#237FA1" stroke-width="2"/>
+<circle cx="651.0648055224226" cy="165" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M634.2262691010552 181 L646.6373859911387 181" stroke="#17177D" stroke-width="3"/>
+<path d="M634.2262691010552 176 L634.2262691010552 186" stroke="#17177D" stroke-width="2"/>
+<path d="M646.6373859911387 176 L646.6373859911387 186" stroke="#17177D" stroke-width="2"/>
+<rect x="635.931827546097" y="176.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="220" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="700" fill="#000000">Kinship</text>
+<path d="M663.0786578327559 206 L673.8807532224738 206" stroke="#237FA1" stroke-width="3"/>
+<path d="M663.0786578327559 201 L663.0786578327559 211" stroke="#237FA1" stroke-width="2"/>
+<path d="M673.8807532224738 201 L673.8807532224738 211" stroke="#237FA1" stroke-width="2"/>
+<circle cx="668.4797055276148" cy="206" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M804.4976525566476 222 L837.994777550998 222" stroke="#17177D" stroke-width="3"/>
+<path d="M804.4976525566476 217 L804.4976525566476 227" stroke="#17177D" stroke-width="2"/>
+<path d="M837.994777550998 217 L837.994777550998 227" stroke="#17177D" stroke-width="2"/>
+<rect x="816.7462150538231" y="217.5" width="9.0" height="9.0" fill="#17177D"/>
+<path d="M36 235 L965 235" stroke="#DADADA" stroke-width="1"/>
+<text x="36" y="261" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Financial   ·   Edges</text>
+<path d="M446.05861069567214 247 L472.25133236682166 247" stroke="#237FA1" stroke-width="3"/>
+<path d="M446.05861069567214 242 L446.05861069567214 252" stroke="#237FA1" stroke-width="2"/>
+<path d="M472.25133236682166 242 L472.25133236682166 252" stroke="#237FA1" stroke-width="2"/>
+<circle cx="459.15497153124693" cy="247" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M392.3922815678559 263 L434.1401252447151 263" stroke="#17177D" stroke-width="3"/>
+<path d="M392.3922815678559 258 L392.3922815678559 268" stroke="#17177D" stroke-width="2"/>
+<path d="M434.1401252447151 258 L434.1401252447151 268" stroke="#17177D" stroke-width="2"/>
+<rect x="408.7662034062855" y="258.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="302" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Financial   ·   Isolates</text>
+<path d="M568.8570088805785 288 L702.1793212783676 288" stroke="#237FA1" stroke-width="3"/>
+<path d="M568.8570088805785 283 L568.8570088805785 293" stroke="#237FA1" stroke-width="2"/>
+<path d="M702.1793212783676 283 L702.1793212783676 293" stroke="#237FA1" stroke-width="2"/>
+<circle cx="635.5181650794732" cy="288" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M571.4610461104643 304 L716.1155884510545 304" stroke="#17177D" stroke-width="3"/>
+<path d="M571.4610461104643 299 L571.4610461104643 309" stroke="#17177D" stroke-width="2"/>
+<path d="M716.1155884510545 299 L716.1155884510545 309" stroke="#17177D" stroke-width="2"/>
+<rect x="639.2883172807594" y="299.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="343" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Financial   ·   ESP (OTP1)</text>
+<path d="M651.5420826380748 329 L676.2864871237916 329" stroke="#237FA1" stroke-width="3"/>
+<path d="M651.5420826380748 324 L651.5420826380748 334" stroke="#237FA1" stroke-width="2"/>
+<path d="M676.2864871237916 324 L676.2864871237916 334" stroke="#237FA1" stroke-width="2"/>
+<circle cx="663.9142848809332" cy="329" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M643.0919007135226 345 L669.4777215059813 345" stroke="#17177D" stroke-width="3"/>
+<path d="M643.0919007135226 340 L643.0919007135226 350" stroke="#17177D" stroke-width="2"/>
+<path d="M669.4777215059813 340 L669.4777215059813 350" stroke="#17177D" stroke-width="2"/>
+<rect x="651.7848111097519" y="340.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="384" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Financial   ·   Reciprocity</text>
+<path d="M736.7897957375515 370 L807.9474835227585 370" stroke="#237FA1" stroke-width="3"/>
+<path d="M736.7897957375515 365 L736.7897957375515 375" stroke="#237FA1" stroke-width="2"/>
+<path d="M807.9474835227585 365 L807.9474835227585 375" stroke="#237FA1" stroke-width="2"/>
+<circle cx="772.3686396301549" cy="370" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M694.6696656206718 386 L756.1947519912981 386" stroke="#17177D" stroke-width="3"/>
+<path d="M694.6696656206718 381 L694.6696656206718 391" stroke="#17177D" stroke-width="2"/>
+<path d="M756.1947519912981 381 L756.1947519912981 391" stroke="#17177D" stroke-width="2"/>
+<rect x="720.9322088059848" y="381.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="425" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Financial   ·   Wealth difference</text>
+<path d="M662.6969135378704 411 L671.36193488115 411" stroke="#237FA1" stroke-width="3"/>
+<path d="M662.6969135378704 406 L662.6969135378704 416" stroke="#237FA1" stroke-width="2"/>
+<path d="M671.36193488115 406 L671.36193488115 416" stroke="#237FA1" stroke-width="2"/>
+<circle cx="667.0294242095102" cy="411" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M663.8756545508378 427 L673.8852339307346 427" stroke="#17177D" stroke-width="3"/>
+<path d="M663.8756545508378 422 L663.8756545508378 432" stroke="#17177D" stroke-width="2"/>
+<path d="M673.8852339307346 422 L673.8852339307346 432" stroke="#17177D" stroke-width="2"/>
+<rect x="664.3804442407862" y="422.5" width="9.0" height="9.0" fill="#17177D"/>
+<path d="M36 440 L965 440" stroke="#DADADA" stroke-width="1"/>
+<text x="36" y="466" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Material   ·   Edges</text>
+<path d="M428.140591272862 452 L458.73455291898284 452" stroke="#237FA1" stroke-width="3"/>
+<path d="M428.140591272862 447 L428.140591272862 457" stroke="#237FA1" stroke-width="2"/>
+<path d="M458.73455291898284 447 L458.73455291898284 457" stroke="#237FA1" stroke-width="2"/>
+<circle cx="443.4375720959224" cy="452" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M384.0560179099158 468 L426.4880944477427 468" stroke="#17177D" stroke-width="3"/>
+<path d="M384.0560179099158 463 L384.0560179099158 473" stroke="#17177D" stroke-width="2"/>
+<path d="M426.4880944477427 463 L426.4880944477427 473" stroke="#17177D" stroke-width="2"/>
+<rect x="400.7720561788294" y="463.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="507" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Material   ·   Isolates</text>
+<path d="M586.1744063049441 493 L704.5396168581225 493" stroke="#237FA1" stroke-width="3"/>
+<path d="M586.1744063049441 488 L586.1744063049441 498" stroke="#237FA1" stroke-width="2"/>
+<path d="M704.5396168581225 488 L704.5396168581225 498" stroke="#237FA1" stroke-width="2"/>
+<circle cx="645.3570115815334" cy="493" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M582.9733145282389 509 L731.3268227822306 509" stroke="#17177D" stroke-width="3"/>
+<path d="M582.9733145282389 504 L582.9733145282389 514" stroke="#17177D" stroke-width="2"/>
+<path d="M731.3268227822306 504 L731.3268227822306 514" stroke="#17177D" stroke-width="2"/>
+<rect x="652.6500686552349" y="504.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="548" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Material   ·   ESP (OTP1)</text>
+<path d="M670.3177140640375 534 L687.7113544873209 534" stroke="#237FA1" stroke-width="3"/>
+<path d="M670.3177140640375 529 L670.3177140640375 539" stroke="#237FA1" stroke-width="2"/>
+<path d="M687.7113544873209 529 L687.7113544873209 539" stroke="#237FA1" stroke-width="2"/>
+<circle cx="679.0145342756792" cy="534" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M658.347498358462 550 L677.0348549132775 550" stroke="#17177D" stroke-width="3"/>
+<path d="M658.347498358462 545 L658.347498358462 555" stroke="#17177D" stroke-width="2"/>
+<path d="M677.0348549132775 545 L677.0348549132775 555" stroke="#17177D" stroke-width="2"/>
+<rect x="663.1911766358697" y="545.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="589" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Material   ·   Reciprocity</text>
+<path d="M847.5860382783866 575 L911.6917621714272 575" stroke="#237FA1" stroke-width="3"/>
+<path d="M847.5860382783866 570 L847.5860382783866 580" stroke="#237FA1" stroke-width="2"/>
+<path d="M911.6917621714272 570 L911.6917621714272 580" stroke="#237FA1" stroke-width="2"/>
+<circle cx="879.6389002249066" cy="575" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M764.1522472247359 591 L826.4157972965702 591" stroke="#17177D" stroke-width="3"/>
+<path d="M764.1522472247359 586 L764.1522472247359 596" stroke="#17177D" stroke-width="2"/>
+<path d="M826.4157972965702 586 L826.4157972965702 596" stroke="#17177D" stroke-width="2"/>
+<rect x="790.784022260653" y="586.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="630" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Material   ·   Wealth difference</text>
+<path d="M660.1559786068996 616 L670.5117958824434 616" stroke="#237FA1" stroke-width="3"/>
+<path d="M660.1559786068996 611 L660.1559786068996 621" stroke="#237FA1" stroke-width="2"/>
+<path d="M670.5117958824434 611 L670.5117958824434 621" stroke="#237FA1" stroke-width="2"/>
+<circle cx="665.3338872446715" cy="616" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M660.8031919718846 632 L672.4870857362163 632" stroke="#17177D" stroke-width="3"/>
+<path d="M660.8031919718846 627 L660.8031919718846 637" stroke="#17177D" stroke-width="2"/>
+<path d="M672.4870857362163 627 L672.4870857362163 637" stroke="#17177D" stroke-width="2"/>
+<rect x="662.1451388540504" y="627.5" width="9.0" height="9.0" fill="#17177D"/>
+<path d="M36 645 L965 645" stroke="#DADADA" stroke-width="1"/>
+<text x="36" y="671" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor   ·   Edges</text>
+<path d="M439.03861538796207 657 L466.90830750572536 657" stroke="#237FA1" stroke-width="3"/>
+<path d="M439.03861538796207 652 L439.03861538796207 662" stroke="#237FA1" stroke-width="2"/>
+<path d="M466.90830750572536 652 L466.90830750572536 662" stroke="#237FA1" stroke-width="2"/>
+<circle cx="452.97346144684394" cy="657" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M391.2388651841092 673 L433.4400061250178 673" stroke="#17177D" stroke-width="3"/>
+<path d="M391.2388651841092 668 L391.2388651841092 678" stroke="#17177D" stroke-width="2"/>
+<path d="M433.4400061250178 668 L433.4400061250178 678" stroke="#17177D" stroke-width="2"/>
+<rect x="407.8394356545638" y="668.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="712" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor   ·   Isolates</text>
+<path d="M541.3470798965201 698 L671.8144708033664 698" stroke="#237FA1" stroke-width="3"/>
+<path d="M541.3470798965201 693 L541.3470798965201 703" stroke="#237FA1" stroke-width="2"/>
+<path d="M671.8144708033664 693 L671.8144708033664 703" stroke="#237FA1" stroke-width="2"/>
+<circle cx="606.5807753499433" cy="698" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M544.6632855403213 714 L684.0340475768918 714" stroke="#17177D" stroke-width="3"/>
+<path d="M544.6632855403213 709 L544.6632855403213 719" stroke="#17177D" stroke-width="2"/>
+<path d="M684.0340475768918 709 L684.0340475768918 719" stroke="#17177D" stroke-width="2"/>
+<rect x="609.8486665586065" y="709.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="753" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor   ·   ESP (OTP1)</text>
+<path d="M687.1617489785572 739 L721.0821040019747 739" stroke="#237FA1" stroke-width="3"/>
+<path d="M687.1617489785572 734 L687.1617489785572 744" stroke="#237FA1" stroke-width="2"/>
+<path d="M721.0821040019747 734 L721.0821040019747 744" stroke="#237FA1" stroke-width="2"/>
+<circle cx="704.1219264902659" cy="739" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M670.7432289599308 755 L705.8820331929045 755" stroke="#17177D" stroke-width="3"/>
+<path d="M670.7432289599308 750 L670.7432289599308 760" stroke="#17177D" stroke-width="2"/>
+<path d="M705.8820331929045 750 L705.8820331929045 760" stroke="#17177D" stroke-width="2"/>
+<rect x="683.8126310764177" y="750.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="794" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor   ·   Reciprocity</text>
+<path d="M544.8892626331757 780 L635.0002544301212 780" stroke="#237FA1" stroke-width="3"/>
+<path d="M544.8892626331757 775 L544.8892626331757 785" stroke="#237FA1" stroke-width="2"/>
+<path d="M635.0002544301212 775 L635.0002544301212 785" stroke="#237FA1" stroke-width="2"/>
+<circle cx="589.9447585316483" cy="780" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M585.703871108485 796 L659.6770540704516 796" stroke="#17177D" stroke-width="3"/>
+<path d="M585.703871108485 791 L585.703871108485 801" stroke="#17177D" stroke-width="2"/>
+<path d="M659.6770540704516 791 L659.6770540704516 801" stroke="#17177D" stroke-width="2"/>
+<rect x="618.1904625894682" y="791.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="835" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor   ·   Wealth difference</text>
+<path d="M657.2712631424212 821 L664.7623447750947 821" stroke="#237FA1" stroke-width="3"/>
+<path d="M657.2712631424212 816 L657.2712631424212 826" stroke="#237FA1" stroke-width="2"/>
+<path d="M664.7623447750947 816 L664.7623447750947 826" stroke="#237FA1" stroke-width="2"/>
+<circle cx="661.0168039587579" cy="821" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M657.0090147145056 837 L665.8684027376248 837" stroke="#17177D" stroke-width="3"/>
+<path d="M657.0090147145056 832 L657.0090147145056 842" stroke="#17177D" stroke-width="2"/>
+<path d="M665.8684027376248 832 L665.8684027376248 842" stroke="#17177D" stroke-width="2"/>
+<rect x="656.9387087260652" y="832.5" width="9.0" height="9.0" fill="#17177D"/>
+<path d="M36 850 L965 850" stroke="#DADADA" stroke-width="1"/>
+<text x="36" y="876" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Material / Financial   ·   Overlap</text>
+<path d="M774.2924654022071 862 L831.3346243111296 862" stroke="#237FA1" stroke-width="3"/>
+<path d="M774.2924654022071 857 L774.2924654022071 867" stroke="#237FA1" stroke-width="2"/>
+<path d="M831.3346243111296 857 L831.3346243111296 867" stroke="#237FA1" stroke-width="2"/>
+<circle cx="802.8135448566686" cy="862" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M698.7618258740683 878 L749.8351847683119 878" stroke="#17177D" stroke-width="3"/>
+<path d="M698.7618258740683 873 L698.7618258740683 883" stroke="#17177D" stroke-width="2"/>
+<path d="M749.8351847683119 873 L749.8351847683119 883" stroke="#17177D" stroke-width="2"/>
+<rect x="719.7985053211903" y="873.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="917" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor / Financial   ·   Overlap</text>
+<path d="M667.5585349990996 903 L729.2339020885084 903" stroke="#237FA1" stroke-width="3"/>
+<path d="M667.5585349990996 898 L667.5585349990996 908" stroke="#237FA1" stroke-width="2"/>
+<path d="M729.2339020885084 898 L729.2339020885084 908" stroke="#237FA1" stroke-width="2"/>
+<circle cx="698.396218543804" cy="903" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M654.5664859944986 919 L698.5330951475986 919" stroke="#17177D" stroke-width="3"/>
+<path d="M654.5664859944986 914 L654.5664859944986 924" stroke="#17177D" stroke-width="2"/>
+<path d="M698.5330951475986 914 L698.5330951475986 924" stroke="#17177D" stroke-width="2"/>
+<rect x="672.0497905710487" y="914.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="958" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor / Material   ·   Overlap</text>
+<path d="M674.9265923605475 944 L745.4484648303375 944" stroke="#237FA1" stroke-width="3"/>
+<path d="M674.9265923605475 939 L674.9265923605475 949" stroke="#237FA1" stroke-width="2"/>
+<path d="M745.4484648303375 939 L745.4484648303375 949" stroke="#237FA1" stroke-width="2"/>
+<circle cx="710.1875285954427" cy="944" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M645.2084606595218 960 L694.5246094405813 960" stroke="#17177D" stroke-width="3"/>
+<path d="M645.2084606595218 955 L645.2084606595218 965" stroke="#17177D" stroke-width="2"/>
+<path d="M694.5246094405813 955 L694.5246094405813 965" stroke="#17177D" stroke-width="2"/>
+<rect x="665.3665350500517" y="955.5" width="9.0" height="9.0" fill="#17177D"/>
+<path d="M36 973 L965 973" stroke="#DADADA" stroke-width="1"/>
+<text x="36" y="999" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Material / Financial   ·   Reciprocity</text>
+<path d="M600.4861299981665 985 L668.541188376156 985" stroke="#237FA1" stroke-width="3"/>
+<path d="M600.4861299981665 980 L600.4861299981665 990" stroke="#237FA1" stroke-width="2"/>
+<path d="M668.541188376156 980 L668.541188376156 990" stroke="#237FA1" stroke-width="2"/>
+<circle cx="634.5136591871612" cy="985" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M614.6087693591338 1001 L670.3528503600525 1001" stroke="#17177D" stroke-width="3"/>
+<path d="M614.6087693591338 996 L614.6087693591338 1006" stroke="#17177D" stroke-width="2"/>
+<path d="M670.3528503600525 996 L670.3528503600525 1006" stroke="#17177D" stroke-width="2"/>
+<rect x="637.9808098595931" y="996.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="1040" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor / Financial   ·   Reciprocity</text>
+<path d="M692.391106823302 1026 L747.6176722553193 1026" stroke="#237FA1" stroke-width="3"/>
+<path d="M692.391106823302 1021 L692.391106823302 1031" stroke="#237FA1" stroke-width="2"/>
+<path d="M747.6176722553193 1021 L747.6176722553193 1031" stroke="#237FA1" stroke-width="2"/>
+<circle cx="720.0043895393108" cy="1026" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M667.9576849948561 1042 L710.3878192930976 1042" stroke="#17177D" stroke-width="3"/>
+<path d="M667.9576849948561 1037 L667.9576849948561 1047" stroke="#17177D" stroke-width="2"/>
+<path d="M710.3878192930976 1037 L710.3878192930976 1047" stroke="#17177D" stroke-width="2"/>
+<rect x="684.6727521439768" y="1037.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="1081" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#000000">Labor / Material   ·   Reciprocity</text>
+<path d="M711.705448709368 1067 L779.744698197398 1067" stroke="#237FA1" stroke-width="3"/>
+<path d="M711.705448709368 1062 L711.705448709368 1072" stroke="#237FA1" stroke-width="2"/>
+<path d="M779.744698197398 1062 L779.744698197398 1072" stroke="#237FA1" stroke-width="2"/>
+<circle cx="745.725073453383" cy="1067" r="4.5" fill="#83CEE7" stroke="#237FA1"/>
+<path d="M662.3054828494531 1083 L711.1781454616315 1083" stroke="#17177D" stroke-width="3"/>
+<path d="M662.3054828494531 1078 L662.3054828494531 1088" stroke="#17177D" stroke-width="2"/>
+<path d="M711.1781454616315 1078 L711.1781454616315 1088" stroke="#17177D" stroke-width="2"/>
+<rect x="682.2418141555424" y="1078.5" width="9.0" height="9.0" fill="#17177D"/>
+<text x="36" y="1162" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">Both fits met Hummel’s stopping rule. One estimation chain per fit limits convergence checks.</text>
+<text x="36" y="1192" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">Global mixing remains uncertain. The published execution is unverified.</text>
+</svg>

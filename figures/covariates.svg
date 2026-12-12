@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 590" width="940" height="590">
+<title>Distance and kinship in the ERGM</title><rect width="100%" height="100%" fill="white"/>
+<text x="36" y="51" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="32" font-weight="700" fill="#000000">Distance and kinship in the ERGM</text>
+<text x="36" y="94" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#242424">Odds ratios with 95% Wald intervals · log scale</text>
+<circle cx="44" cy="139" r="6" fill="#83CEE7" stroke="#237FA1"/>
+<text x="60" y="145" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#000000">Released code</text>
+<rect x="238" y="133" width="12" height="12" fill="#17177D"/>
+<text x="260" y="145" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#000000">ID-aligned</text>
+<text x="36" y="215" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="23" font-weight="700" fill="#000000">Distance per 100 recorded units</text>
+<path d="M77.90028242098076 297 L529.8717916841181 297" stroke="#000000" stroke-width="1.25"/>
+<path d="M77.90028242098076 297 L77.90028242098076 302" stroke="#000000" stroke-width="1.25"/>
+<text x="77.90028242098076" y="322" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.5</text>
+<path d="M145.9287731578434 232 L145.9287731578434 297" stroke="#888888" stroke-width="1.25"/>
+<path d="M145.9287731578434 297 L145.9287731578434 302" stroke="#000000" stroke-width="1.25"/>
+<text x="145.9287731578434" y="322" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">1</text>
+<path d="M213.95726389470605 297 L213.95726389470605 302" stroke="#000000" stroke-width="1.25"/>
+<text x="213.95726389470605" y="322" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">2</text>
+<path d="M303.88603705254945 297 L303.88603705254945 302" stroke="#000000" stroke-width="1.25"/>
+<text x="303.88603705254945" y="322" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">5</text>
+<path d="M371.91452778941215 297 L371.91452778941215 302" stroke="#000000" stroke-width="1.25"/>
+<text x="371.91452778941215" y="322" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">10</text>
+<path d="M439.9430185262747 297 L439.9430185262747 302" stroke="#000000" stroke-width="1.25"/>
+<text x="439.9430185262747" y="322" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">20</text>
+<path d="M529.8717916841181 297 L529.8717916841181 302" stroke="#000000" stroke-width="1.25"/>
+<text x="529.8717916841181" y="322" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">50</text>
+<text x="640" y="255" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#000000">0.820  (0.768–0.876)</text>
+<path d="M119.98872517825971 248 L132.8937545107148 248" stroke="#237FA1" stroke-width="3"/>
+<path d="M119.98872517825971 243 L119.98872517825971 253" stroke="#237FA1" stroke-width="2"/>
+<path d="M132.8937545107148 243 L132.8937545107148 253" stroke="#237FA1" stroke-width="2"/>
+<circle cx="126.44123984448723" cy="248" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<text x="640" y="284" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#000000">0.647  (0.564–0.743)</text>
+<path d="M89.71662906147392 278 L116.78510020201887 278" stroke="#17177D" stroke-width="3"/>
+<path d="M89.71662906147392 273 L89.71662906147392 283" stroke="#17177D" stroke-width="2"/>
+<path d="M116.78510020201887 273 L116.78510020201887 283" stroke="#17177D" stroke-width="2"/>
+<rect x="98.25086463174634" y="273" width="10" height="10" fill="#17177D"/>
+<text x="36" y="373" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="23" font-weight="700" fill="#000000">Kinship (kin vs. non-kin)</text>
+<path d="M77.90028242098076 455 L529.8717916841181 455" stroke="#000000" stroke-width="1.25"/>
+<path d="M77.90028242098076 455 L77.90028242098076 460" stroke="#000000" stroke-width="1.25"/>
+<text x="77.90028242098076" y="480" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.5</text>
+<path d="M145.9287731578434 390 L145.9287731578434 455" stroke="#888888" stroke-width="1.25"/>
+<path d="M145.9287731578434 455 L145.9287731578434 460" stroke="#000000" stroke-width="1.25"/>
+<text x="145.9287731578434" y="480" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">1</text>
+<path d="M213.95726389470605 455 L213.95726389470605 460" stroke="#000000" stroke-width="1.25"/>
+<text x="213.95726389470605" y="480" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">2</text>
+<path d="M303.88603705254945 455 L303.88603705254945 460" stroke="#000000" stroke-width="1.25"/>
+<text x="303.88603705254945" y="480" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">5</text>
+<path d="M371.91452778941215 455 L371.91452778941215 460" stroke="#000000" stroke-width="1.25"/>
+<text x="371.91452778941215" y="480" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">10</text>
+<path d="M439.9430185262747 455 L439.9430185262747 460" stroke="#000000" stroke-width="1.25"/>
+<text x="439.9430185262747" y="480" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">20</text>
+<path d="M529.8717916841181 455 L529.8717916841181 460" stroke="#000000" stroke-width="1.25"/>
+<text x="529.8717916841181" y="480" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">50</text>
+<text x="640" y="413" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#000000">1.207  (1.071–1.361)</text>
+<path d="M152.64328253162492 406 L176.2025004411443 406" stroke="#237FA1" stroke-width="3"/>
+<path d="M152.64328253162492 401 L152.64328253162492 411" stroke="#237FA1" stroke-width="2"/>
+<path d="M176.2025004411443 401 L176.2025004411443 411" stroke="#237FA1" stroke-width="2"/>
+<circle cx="164.42289148638463" cy="406" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<text x="640" y="442" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#000000">35.990  (24.805–52.219)</text>
+<path d="M461.0761182957551 436 L534.1328761388199 436" stroke="#17177D" stroke-width="3"/>
+<path d="M461.0761182957551 431 L461.0761182957551 441" stroke="#17177D" stroke-width="2"/>
+<path d="M534.1328761388199 431 L534.1328761388199 441" stroke="#17177D" stroke-width="2"/>
+<rect x="492.60449721728804" y="431" width="10" height="10" fill="#17177D"/>
+<text x="36" y="535" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#242424">Both fits met Hummel’s stopping rule. Each retained one estimation chain.</text>
+<text x="36" y="565" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#242424">Global mixing remains uncertain. The published execution is unverified.</text>
+</svg>

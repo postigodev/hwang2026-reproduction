@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the exact revision used and cite Hwang et al. separately."
+title: "Household ordering in a multilayer ERGM: a reproduction of Hwang et al. (2026)"
+authors:
+  - family-names: Postigo
+    given-names: Piero
+repository-code: "https://github.com/postigodev/hwang2026-reproduction"
+type: software

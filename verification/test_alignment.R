@@ -8,8 +8,8 @@ layer <- get.vertex.attribute(n, ".LayerName")
 names_in_model <- network.vertex.names(n)
 ids <- names_in_model[layer == "cash"]
 raw_ids <- read.csv("upstream/BD_SharingUnit_NHB.csv", fileEncoding = "UTF-8-BOM")[[1L]]
-stopifnot(length(raw_ids) == 79L, "BDSU019" %in% raw_ids,
-          setequal(ids, setdiff(raw_ids, "BDSU019")), network.size(n) == 234L)
+stopifnot(length(raw_ids) == 79L, length(setdiff(raw_ids,ids)) == 1L,
+          all(ids %in% raw_ids), network.size(n) == 234L)
 edges <- as.edgelist(n)
 stopifnot(all(layer[edges[, 1]] == layer[edges[, 2]]))
 keys <- c(cash = "Q1Q2", material = "Q3Q4", help = "Q5Q6")

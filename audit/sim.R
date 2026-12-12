@@ -1,0 +1,18 @@
+options(warn=1)
+suppressPackageStartupMessages(library(ergm.multi))
+a=commandArgs(TRUE); path=a[1]; seed=as.integer(a[2]); out=a[3]
+fit=readRDS(file.path(path,"fit.rds"))
+panels=read.csv("panels.csv")
+source("count.R")
+stopifnot(all(count(fit$network)==panels$observed))
+control=ergm::control.simulate.ergm(MCMC.interval=4096,MCMC.burnin=131072)
+print(control[c("MCMC.interval","MCMC.burnin","MCMC.scale")])
+set.seed(seed)
+nets=simulate(fit,nsim=1117,control=control,output="network")
+stopifnot(length(nets)==1117)
+y=t(vapply(nets,function(n) {
+  e=network::as.edgelist(n)
+  c(count(n),tabulate(match(layer[e[,1]],keys),nbins=3))
+},numeric(30)))
+colnames(y)=c(panels$panel,keys)
+write.csv(y,file.path(out,"draws.csv"),row.names=FALSE)

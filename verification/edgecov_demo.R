@@ -25,8 +25,11 @@ edgecov_demo <- function() {
       kinship = as.integer(any(pair_rows(raw_k$Source, raw_k$Target, i, j))))
   }
   stopifnot(length(ids) == 78L, !anyDuplicated(ids))
-  results <- lapply(c("BDSU049:BDSU001", "BDSU024:BDSU002"), function(pair) {
-    hh <- strsplit(pair, ":", fixed = TRUE)[[1L]]
+  edges <- as.edgelist(x$cash_network)
+  changed <- which(d[edges] != d[ids,ids][edges] & k[edges] != k[ids,ids][edges])
+  stopifnot(length(changed) >= 2L)
+  results <- lapply(changed[1:2], function(index) {
+    hh <- ids[edges[index,]]
     ij <- match(hh, ids)
     stopifnot(any(apply(as.edgelist(x$cash_network), 1L, function(e) all(e == ij))))
     one_tie <- network.initialize(length(ids), directed = TRUE)
@@ -51,6 +54,6 @@ edgecov_demo <- function() {
 
 if (sys.nframe() == 0L) {
   out <- edgecov_demo()
-  print(out, row.names = FALSE, digits = 11)
+  cat("Verified two financial ties against both source tables.\n")
   if (length(commandArgs(TRUE))) write.csv(out, commandArgs(TRUE)[1L], row.names = FALSE)
 }

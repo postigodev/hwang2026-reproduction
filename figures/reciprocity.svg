@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 740" width="1120" height="740">
+<title>Reciprocity among salaried households</title><rect width="100%" height="100%" fill="white"/>
+<text x="36" y="51" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="32" font-weight="700" fill="#000000">Reciprocity among salaried households</text>
+<circle cx="44" cy="119" r="6" fill="#83CEE7" stroke="#237FA1"/>
+<text x="60" y="125" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#000000">Released code</text>
+<rect x="238" y="113" width="12" height="12" fill="#17177D"/>
+<text x="260" y="125" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#000000">ID-aligned</text>
+<text x="1080" y="125" text-anchor="end" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" fill="#242424">Inclusive two-sided tail probability</text>
+<text x="293.5" y="180" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#000000">Financial support layer</text>
+<text x="36" y="217" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="700" fill="#000000">Matched spacing</text>
+<path d="M160 367 L427 367" stroke="#000000" stroke-width="1.25"/>
+<path d="M160 367 L160 372" stroke="#000000" stroke-width="1.25"/>
+<text x="160" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0</text>
+<path d="M226.75 367 L226.75 372" stroke="#000000" stroke-width="1.25"/>
+<text x="226.75" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.25</text>
+<path d="M293.5 367 L293.5 372" stroke="#000000" stroke-width="1.25"/>
+<text x="293.5" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.5</text>
+<path d="M360.25 367 L360.25 372" stroke="#000000" stroke-width="1.25"/>
+<text x="360.25" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.75</text>
+<path d="M427 367 L427 372" stroke="#000000" stroke-width="1.25"/>
+<text x="427" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">1</text>
+<text x="36" y="256" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">890716</text>
+<path d="M160 250 L427 250" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="185.098" cy="244" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="253.25599999999997" y="251" width="10" height="10" fill="#17177D"/>
+<text x="36" y="290" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">890717</text>
+<path d="M160 284 L427 284" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="284.422" cy="278" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="229.226" y="285" width="10" height="10" fill="#17177D"/>
+<text x="36" y="324" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">890718</text>
+<path d="M160 318 L427 318" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="186.166" cy="312" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="236.168" y="319" width="10" height="10" fill="#17177D"/>
+<text x="36" y="358" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">890719</text>
+<path d="M160 352 L427 352" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="221.41" cy="346" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="226.022" y="353" width="10" height="10" fill="#17177D"/>
+<text x="36" y="428" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="700" fill="#000000">Wider spacing</text>
+<path d="M160 578 L427 578" stroke="#000000" stroke-width="1.25"/>
+<path d="M160 578 L160 583" stroke="#000000" stroke-width="1.25"/>
+<text x="160" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0</text>
+<path d="M226.75 578 L226.75 583" stroke="#000000" stroke-width="1.25"/>
+<text x="226.75" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.25</text>
+<path d="M293.5 578 L293.5 583" stroke="#000000" stroke-width="1.25"/>
+<text x="293.5" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.5</text>
+<path d="M360.25 578 L360.25 583" stroke="#000000" stroke-width="1.25"/>
+<text x="360.25" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.75</text>
+<path d="M427 578 L427 583" stroke="#000000" stroke-width="1.25"/>
+<text x="427" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">1</text>
+<text x="36" y="467" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">890722</text>
+<path d="M160 461 L427 461" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="201.118" cy="455" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="246.31400000000002" y="462" width="10" height="10" fill="#17177D"/>
+<text x="36" y="501" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">890723</text>
+<path d="M160 495 L427 495" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="195.778" cy="489" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="251.654" y="496" width="10" height="10" fill="#17177D"/>
+<text x="36" y="535" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">890724</text>
+<path d="M160 529 L427 529" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="208.06" cy="523" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="243.11" y="530" width="10" height="10" fill="#17177D"/>
+<text x="36" y="569" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="400" fill="#242424">890725</text>
+<path d="M160 563 L427 563" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="193.642" cy="557" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="248.98399999999998" y="564" width="10" height="10" fill="#17177D"/>
+<text x="612.5" y="180" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#000000">Material support layer</text>
+<path d="M479 367 L746 367" stroke="#000000" stroke-width="1.25"/>
+<path d="M479 367 L479 372" stroke="#000000" stroke-width="1.25"/>
+<text x="479" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0</text>
+<path d="M545.75 367 L545.75 372" stroke="#000000" stroke-width="1.25"/>
+<text x="545.75" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.25</text>
+<path d="M612.5 367 L612.5 372" stroke="#000000" stroke-width="1.25"/>
+<text x="612.5" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.5</text>
+<path d="M679.25 367 L679.25 372" stroke="#000000" stroke-width="1.25"/>
+<text x="679.25" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.75</text>
+<path d="M746 367 L746 372" stroke="#000000" stroke-width="1.25"/>
+<text x="746" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">1</text>
+<path d="M479 250 L746 250" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="617.306" cy="244" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="711.096" y="251" width="10" height="10" fill="#17177D"/>
+<path d="M479 284 L746 284" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="733.718" cy="278" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="704.154" y="285" width="10" height="10" fill="#17177D"/>
+<path d="M479 318 L746 318" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="619.442" cy="312" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="741" y="319" width="10" height="10" fill="#17177D"/>
+<path d="M479 352 L746 352" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="680.318" cy="346" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="741" y="353" width="10" height="10" fill="#17177D"/>
+<path d="M479 578 L746 578" stroke="#000000" stroke-width="1.25"/>
+<path d="M479 578 L479 583" stroke="#000000" stroke-width="1.25"/>
+<text x="479" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0</text>
+<path d="M545.75 578 L545.75 583" stroke="#000000" stroke-width="1.25"/>
+<text x="545.75" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.25</text>
+<path d="M612.5 578 L612.5 583" stroke="#000000" stroke-width="1.25"/>
+<text x="612.5" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.5</text>
+<path d="M679.25 578 L679.25 583" stroke="#000000" stroke-width="1.25"/>
+<text x="679.25" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.75</text>
+<path d="M746 578 L746 583" stroke="#000000" stroke-width="1.25"/>
+<text x="746" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">1</text>
+<path d="M479 461 L746 461" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="638.6659999999999" cy="455" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="699.8820000000001" y="462" width="10" height="10" fill="#17177D"/>
+<path d="M479 495 L746 495" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="631.7239999999999" cy="489" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="702.552" y="496" width="10" height="10" fill="#17177D"/>
+<path d="M479 529 L746 529" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="648.278" cy="523" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="717.504" y="530" width="10" height="10" fill="#17177D"/>
+<path d="M479 563 L746 563" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="606.092" cy="557" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="726.582" y="564" width="10" height="10" fill="#17177D"/>
+<text x="931.5" y="180" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" fill="#000000">Labor support layer</text>
+<path d="M798 367 L1065 367" stroke="#000000" stroke-width="1.25"/>
+<path d="M798 367 L798 372" stroke="#000000" stroke-width="1.25"/>
+<text x="798" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0</text>
+<path d="M864.75 367 L864.75 372" stroke="#000000" stroke-width="1.25"/>
+<text x="864.75" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.25</text>
+<path d="M931.5 367 L931.5 372" stroke="#000000" stroke-width="1.25"/>
+<text x="931.5" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.5</text>
+<path d="M998.25 367 L998.25 372" stroke="#000000" stroke-width="1.25"/>
+<text x="998.25" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.75</text>
+<path d="M1065 367 L1065 372" stroke="#000000" stroke-width="1.25"/>
+<text x="1065" y="392" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">1</text>
+<path d="M798 250 L1065 250" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="804.408" cy="244" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="825.574" y="251" width="10" height="10" fill="#17177D"/>
+<path d="M798 284 L1065 284" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="837.516" cy="278" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="819.166" y="285" width="10" height="10" fill="#17177D"/>
+<path d="M798 318 L1065 318" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="816.69" cy="312" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="814.894" y="319" width="10" height="10" fill="#17177D"/>
+<path d="M798 352 L1065 352" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="830.04" cy="346" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="820.234" y="353" width="10" height="10" fill="#17177D"/>
+<path d="M798 578 L1065 578" stroke="#000000" stroke-width="1.25"/>
+<path d="M798 578 L798 583" stroke="#000000" stroke-width="1.25"/>
+<text x="798" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0</text>
+<path d="M864.75 578 L864.75 583" stroke="#000000" stroke-width="1.25"/>
+<text x="864.75" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.25</text>
+<path d="M931.5 578 L931.5 583" stroke="#000000" stroke-width="1.25"/>
+<text x="931.5" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.5</text>
+<path d="M998.25 578 L998.25 583" stroke="#000000" stroke-width="1.25"/>
+<text x="998.25" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">0.75</text>
+<path d="M1065 578 L1065 583" stroke="#000000" stroke-width="1.25"/>
+<text x="1065" y="603" text-anchor="middle" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="400" fill="#242424">1</text>
+<path d="M798 461 L1065 461" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="814.02" cy="455" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="821.836" y="462" width="10" height="10" fill="#17177D"/>
+<path d="M798 495 L1065 495" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="812.952" cy="489" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="826.642" y="496" width="10" height="10" fill="#17177D"/>
+<path d="M798 529 L1065 529" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="822.03" cy="523" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="828.244" y="530" width="10" height="10" fill="#17177D"/>
+<path d="M798 563 L1065 563" stroke="#E6E6E6" stroke-width="1"/>
+<circle cx="812.418" cy="557" r="5" fill="#83CEE7" stroke="#237FA1"/>
+<rect x="825.04" y="564" width="10" height="10" fill="#17177D"/>
+<text x="36" y="645" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#242424">Each row shows one seed. Ties count in both tails. The smaller tail is doubled and capped at one.</text>
+<text x="36" y="678" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#242424">Hummel stopping and shared starting states within each fit limit convergence checks.</text>
+<text x="36" y="711" text-anchor="start" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" fill="#242424">Draws are serially dependent. Global mixing and the published execution remain uncertain.</text>
+</svg>
